@@ -19,9 +19,10 @@ Projeto com análise de dataset do IMDB para resolução de problemas de negóci
 * Consulta ao relatório PDF para verificar análises anteriores;
 * Abrir model_pipeline.ipynb para reproduzir análises e previsões;
 * Para fazer novas previsões, importar o modelo:
-import joblib
-pipeline = joblib.load("imdb_model.pkl")
-# Incluir dados de novos filmes para previsão
-predict_rating = pipeline.predict(new_movie_dataframe)
+   ```bash
+   import joblib
+   pipeline = joblib.load("imdb_model.pkl")
+   # Incluir dados de novos filmes para previsão
+   predict_rating = pipeline.predict(new_movie_dataframe)
 
-Espero que gostem (;
+Espero que seja proveitoso (;
